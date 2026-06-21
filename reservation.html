@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation</title>
+    <link rel="stylesheet" href="reservation.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="menu.html">Menu</a>
+        <a href="galerie.html">Galerie</a>
+        <a href="histoire.html">Histoire</a>
+        <a href="reservation.html">Réservation</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <header>
+        <h4>Réservation</h4>
+        <h1>Restaurant Malagasy</h1>
+    </header>
+    <p class="texte">
+        Si vous souhaitez effectuer une réservation en ligne,
+        veuillez remplir le formulaire ci-dessous ou consulter
+        notre page de contact.
+    </p>
+    <p>
+        <a href="contact.html" class="btn">Contact</a>
+    </p>
+    <div class="formulaire">
+        <form>
+            <fieldset>
+                <legend>Réservation</legend>
+                <label for="reserve">Type de réservation :</label>
+                <select id="reserve">
+                    <option>Sur place</option>
+                    <option>À domicile</option>
+                    <option>Autre</option>
+                </select>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" placeholder="Votre nom">
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" placeholder="Votre prénom">
+                <label for="tel">Téléphone :</label>
+                <input type="tel" id="tel" placeholder="Votre téléphone">
+                <label for="mail">Email :</label>
+                <input type="email" id="mail" placeholder="Votre email">
+                <label for="adresse">Adresse :</label>
+                <input type="text" id="adresse" placeholder="Votre adresse">
+                <div class="boutons">
+                    <button type="submit">Envoyer</button>
+                    <button type="reset">Annuler</button>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+    <footer>
+        © Mira Rajao 2026 EMIT DA2I L1 Groupe B
+    </footer>
+</body>
+</html>
